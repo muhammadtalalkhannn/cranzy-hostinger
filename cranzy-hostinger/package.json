@@ -1,0 +1,13 @@
+{
+  "name": "cranzy-saas-hub",
+  "version": "1.0.0",
+  "description": "Cranzy SaaS Hub — professional multi-tool productivity platform",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
